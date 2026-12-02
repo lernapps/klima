@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "erdkunde/klima",
+  "recapSkip": true,
   "pages": [
     {
       "path": "wetter-klima/wetter-und-klima/",
