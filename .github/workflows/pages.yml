@@ -40,7 +40,7 @@ jobs:
       contents: read
       actions: read # on main: find the run of the pull request that checked the same tree, and take its result
     steps:
-      - uses: lernapps/tooling/actions/app-check@8838edb4e4e609230149285d532ad12f3e2b9c0b # v0.21.2
+      - uses: lernapps/tooling/actions/app-check@1cccc0b4d8dc75f3c0ec69d0e40362f880c5a3e6 # v0.21.4
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: app
@@ -49,7 +49,7 @@ jobs:
       contents: write
       pages: write
     steps:
-      - uses: lernapps/tooling/actions/app-publish@8838edb4e4e609230149285d532ad12f3e2b9c0b # v0.21.2
+      - uses: lernapps/tooling/actions/app-publish@1cccc0b4d8dc75f3c0ec69d0e40362f880c5a3e6 # v0.21.4
   preview:
     # a pull request from this repo only; on closing, it removes the preview without a check
     if: >-
@@ -63,4 +63,4 @@ jobs:
       pull-requests: write
       pages: read # the app's address, for the comment
     steps:
-      - uses: lernapps/tooling/actions/app-preview@8838edb4e4e609230149285d532ad12f3e2b9c0b # v0.21.2
+      - uses: lernapps/tooling/actions/app-preview@1cccc0b4d8dc75f3c0ec69d0e40362f880c5a3e6 # v0.21.4
